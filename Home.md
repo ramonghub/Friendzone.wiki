@@ -14,8 +14,11 @@ Friendzone voegt een aantal functies toe aan een standaard datumprikker applicat
 ##Sketches
 ![](https://raw.githubusercontent.com/ramonghub/Friendzone/master/pics/ActivityLogin.png)
 ![](https://raw.githubusercontent.com/ramonghub/Friendzone/master/pics/ActivityMe.png)
+Datums met geplande activiteit worden gehighlight.
 ![](https://raw.githubusercontent.com/ramonghub/Friendzone/master/pics/ActivityGroup.png)
+Activities worden weergegeven.
 ![](https://raw.githubusercontent.com/ramonghub/Friendzone/master/pics/ActivityActivity.png)
+Voorkeur kan worden aangegeven.
 
 ##Data sets & data sources
 Voor deze app zij geen externe data sets benodigd. Wel dienen de gebruikersinformatie en de activiteiten plus de informatie die daarbij hoort opgeslagen te worden. Hiervoor zal gebruik worden gemaakt van een aantal plugin, namelijk plugins van parse.com.
