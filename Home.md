@@ -1,41 +1,62 @@
-
-#Proposol Minor Programmeren
-Friendzone is een app die de gebruiker in staat stelt om met een bepaalde (groep) andere gebruiker(s) een activiteit te plannen. Het is in zijn beginsel een soort datum prikker. 
+# Design Document
+Friendzone is een app die de gebruiker in staat stelt om met een bepaalde (groep) andere gebruiker(s) een activiteit te plannen. De gebruiker kan voor een activiteit zijn/haar voorkeur van activiteit aangeven. Uiteindelijk wordt activiteit met de meeste stemmen bekend.
 
 ## Functionaliteiten
-Friendzone voegt een aantal functies toe aan een standaard datumprikker applicatie. De gebruikers is nu in staat om lid te zijn van een aantal verschillende (vrienden)groepen. Binnen deze groepen kunnen de leden stemmen over een activiteit. De gebruiker kan bepalen of hij/zij mee doet aan de activiteit en welke activiteit diegene wil doen. De activiteit die het populairst is wordt weergegeven.
+### Minimum viable product
+* Gebruiker kan inloggen met eigen account
+* Er kan een overzicht van activiteiten waar gebruiker aan deel neemt worden weergegeven
+* Per groep kan worden gezien welke activiteiten er zijn gepland
+* De gebruiker kan aanwezig en afwezig zetten.
+* De gebruiker kan zijn/haar voorkeur aangeven per activiteit
 
-##Optionele functies
+### Optional functions
+* De gebruiker kan zich registreren.
+* De gebruiker kan een groep aanmaken.
+* De gebruiker kan een activiteit aanmaken.
+* De gebruiker kan een mogelijkheid toevoegen in het activiteiten scherm.
 * De locatie van de activiteit is in te stellen met Google Maps.
-* Datums kunnen door middel van een kalender worden ingesteld en weergegeven.
-* Activiteiten in het verleden zijn te zien in een soort tijdlijn.
-* Er kunnen foto’s worden toegevoegd aan activiteiten.
+* Er is een kalenderweergave aanwezig waarin de activiteiten geselecteerd kunnen worden.
+* Bij een activiteit die heeft plaats gevonden kunnen foto’s worden toegevoegd.
 
-##Sketches
-![](https://raw.githubusercontent.com/ramonghub/Friendzone/master/pics/ActivityLogin.png)
-![](https://raw.githubusercontent.com/ramonghub/Friendzone/master/pics/ActivityMe.png)
+## Visualisatie
+### Activities / Methods
+* Activity: Login scherm
+In dit scherm kan de gebruiker inloggen. Gebruikersnaam en wachtwoord dienen hierbij te worden opgegeven.
 
-* Datums met geplande activiteit worden gehighlight.
+* Activity: Registreren (optioneel)
+De gebruiker kan zich registreren door middel van een registratiescherm. Gebruikersnaam, wachtwoord en controle wachtwoord dienen hier te worden ingevoerd. Wegens tijdnood kan het zijn dat deze functionaliteit achter wegen wordt gelaten.
 
-![](https://raw.githubusercontent.com/ramonghub/Friendzone/master/pics/ActivityGroup.png)
+* Activity: Me
+Deze pagina wordt geopend wanneer de gebruiker is ingelogd. Op deze pagina wordt een weergave getoond van de activiteiten waaraan de gebruiker deelneemt. De activiteiten worden als lijst weergegeven, echter zou het mooier zijn dat het als kalender wordt weergegeven. Op dit moment is het echter nog niet duidelijk of dit haalbaar is.
 
-* Activities worden weergegeven.
+* Activity: Group
+De gebruiker kan hier een overzicht zien van de activiteiten per groep. Door middel van een (dropdown)menu kan de groep geselecteerd worden. De activiteiten van de groep worden dan weergegeven, met bijbehorende informatie. Het betreft hier de informatie: hoogst scorende activiteit, datum. Er kan hier worden aangegeven of je aanwezig bent of niet.
 
-![](https://raw.githubusercontent.com/ramonghub/Friendzone/master/pics/ActivityActivity.png)
+* Activity: Add group (optioneel)
+De gebruiker is hier in staat om een groep toe te voegen, met benaming en leden. Mogelijk wordt dit gedeelte afgehandeld door parse.com. 
 
-* Voorkeur kan worden aangegeven.
+* Activity: Add activity (optioneel)
+De gebruiker kan een activiteit toevoegen. Mogelijk wordt dit gedeelte afgehandeld door parse.com. 
 
-##Data sets & data sources
-Voor deze app zij geen externe data sets benodigd. Wel dienen de gebruikersinformatie en de activiteiten plus de informatie die daarbij hoort opgeslagen te worden. Hiervoor zal gebruik worden gemaakt van een aantal plugin, namelijk plugins van parse.com.
+* Activity: Activity
+Wanneer een activiteit wordt aangeklikt worden de details getoond. In dit scherm kan er worden aangegeven welke activiteit de gebruiker wel of niet wil doen. De activiteit met de meeste stemmen komt bovenaan te staan. Dit is dan de activiteit die de groep gaat doen.
 
-##Indeling
-In het scherm ActivityGroups kan de gebruiker een groep selecteren. De activiteiten van deze groep worden dan weergegeven. Gebruikers kunnen hier aangeven of ze er bij zijn. Wanneer ze op de activity klikken kunnen ze hun voorkeur aangeven. Ook kunnen ze een nieuwe activity aanmaken.
+## Code
+### Classes
+advanced sketches of UIs that clearly explain which features are connected to which underlying classes
 
-##API
-Een API die gebruikt gaat worden is de API van parse.com. Deze website biedt verschillende mogelijkheden betreft het creeren van een online database. De database kan bestaan uit users en activities. Dit is een simpele oplossing om verschillende functionaliteiten van de app te kunnen realiseren. 
+### Data sets & API’s
+Voor deze app zij geen externe data sets benodigd. Om het gebruik van een online database mogelijk te maken wordt gebruik gemaakt van parse.com. Deze API wordt gebruikt voor het afhandelen van de gebruikersaccounts en de gegevens van de activiteiten. Een mogelijke andere implementatie van een API is de API van Google Maps. Google Maps kan worden gebruikt om de locatie van de activiteit aan te geven.
 
-##Verwachte problemen
+### Database
+a list of data sources, and database tables and fields (and their types) that you’ve decided to implement
+
+## Overige
+### Planning
+De applicatie zal gebouwd worden in chronologische volgorde. Dat wil zegge dat ik zal beginnen met het inlogscherm. Vervolgens word de activity die de persoonlijke activiteiten weergeeft gemaakt. Daarna de activity die de groepen weergeeft. En als laatste de geselecteerde activiteit-pagina met de geselecteerde activiteit en de bijbehorende mogelijkheden. Aan de hand van de kennis die ik heb opgedaan tijdens het traject word er, wanneer er nog tijd over is, bekeken welke functionaliteiten er nog geïmplementeerd kunnen worden. 
+
+### Verwachte problemen
 Omdat ik geen kennis heb over het toepassen van de plugins van parse.com zou ik hier obstakels kunnen tegen komen. Eventuele problemen zou ik kunnen oplossen door kennis in te winnen bij de website of hulp kunnen vragen aan een van de begeleiders. 
 
-##Vergelijkbare apps
-Er zijn verschillende vergelijkbare apps beschikbaar in de Play Store. De applicatie van datumprikker is echter de meest gedownloade. datumprikker.nl is een populaire website die veel wordt gebruikt om met anderen een geschikte datum te vinden. De applicatie van datumprikker.nl doet nagenoeg het zelfde als de website. 
+### Vergelijkbare apps
+Er zijn verschillende vergelijkbare apps beschikbaar in de Play Store. De applicatie van datumprikker is echter de meest gedownloade. datumprikker.nl is een populaire website die veel wordt gebruikt om met anderen een geschikte datum te vinden. De applicatie van datumprikker.nl doet nagenoeg het zelfde als de website. De datumprikker.nl app is uitgebreider dan de applicatie die gemaakt gaat worden. Veel van de functionaliteiten van datumprikker.nl worden weg gelaten.
