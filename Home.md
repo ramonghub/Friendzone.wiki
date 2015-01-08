@@ -51,10 +51,11 @@ Wanneer een activiteit wordt aangeklikt worden de details getoond. In dit scherm
 
 ## Code
 ### Classes
-Om de applicatie volledig werkend te krijgen zijn er meerdere classes benodigd. De volgende classes worden hoogstwaarschijnlijk geimplementeerd. Per class staat beschreven wat de class afhandeld en waarvoor de class in het leven is geroepen. 
+Om de applicatie volledig werkend te krijgen zijn er meerdere classes benodigd. De volgende classes worden hoogstwaarschijnlijk geïmplementeerd. Per class staat beschreven wat de class afhandelt en waarvoor de class in het leven is geroepen. 
 
-* ..
-* ..
+* **ParseData:**  De data van de database wordt hier opgehaald.
+* **SingleList:**  De opmaak van de listview wordt hier bepaald.
+* **..**
 
 ### Data sets & API’s
 Voor deze app zij geen externe data sets benodigd. Om het gebruik van een online database mogelijk te maken wordt gebruik gemaakt van parse.com. Deze API wordt gebruikt voor het afhandelen van de gebruikersaccounts en de gegevens van de activiteiten. Een mogelijke andere implementatie van een API is de API van Google Maps. Google Maps kan worden gebruikt om de locatie van de activiteit aan te geven.
