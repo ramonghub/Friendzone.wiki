@@ -20,26 +20,34 @@ Friendzone is een app die de gebruiker in staat stelt om met een bepaalde (groep
 
 ## Visualisatie
 ### Activities / Methods
-* Activity: Login scherm
+* **Activity: Login scherm**
 In dit scherm kan de gebruiker inloggen. Gebruikersnaam en wachtwoord dienen hierbij te worden opgegeven.
 
-* Activity: Registreren (optioneel)
+![](https://raw.githubusercontent.com/ramonghub/Friendzone/master/pics/ActivityLogin.png)
+
+* **Activity: Registreren (optioneel)**
 De gebruiker kan zich registreren door middel van een registratiescherm. Gebruikersnaam, wachtwoord en controle wachtwoord dienen hier te worden ingevoerd. Wegens tijdnood kan het zijn dat deze functionaliteit achter wegen wordt gelaten.
 
-* Activity: Me
+* **Activity: Me**
 Deze pagina wordt geopend wanneer de gebruiker is ingelogd. Op deze pagina wordt een weergave getoond van de activiteiten waaraan de gebruiker deelneemt. De activiteiten worden als lijst weergegeven, echter zou het mooier zijn dat het als kalender wordt weergegeven. Op dit moment is het echter nog niet duidelijk of dit haalbaar is.
 
-* Activity: Group
+![](https://raw.githubusercontent.com/ramonghub/Friendzone/master/pics/ActivityMe.png)
+
+* **Activity: Group**
 De gebruiker kan hier een overzicht zien van de activiteiten per groep. Door middel van een (dropdown)menu kan de groep geselecteerd worden. De activiteiten van de groep worden dan weergegeven, met bijbehorende informatie. Het betreft hier de informatie: hoogst scorende activiteit, datum. Er kan hier worden aangegeven of je aanwezig bent of niet.
 
-* Activity: Add group (optioneel)
+![](https://raw.githubusercontent.com/ramonghub/Friendzone/master/pics/ActivityGroup.png)
+
+* **Activity: Add group (optioneel)**
 De gebruiker is hier in staat om een groep toe te voegen, met benaming en leden. Mogelijk wordt dit gedeelte afgehandeld door parse.com. 
 
-* Activity: Add activity (optioneel)
+* **Activity: Add activity (optioneel)**
 De gebruiker kan een activiteit toevoegen. Mogelijk wordt dit gedeelte afgehandeld door parse.com. 
 
-* Activity: Activity
+* **Activity: Activity**
 Wanneer een activiteit wordt aangeklikt worden de details getoond. In dit scherm kan er worden aangegeven welke activiteit de gebruiker wel of niet wil doen. De activiteit met de meeste stemmen komt bovenaan te staan. Dit is dan de activiteit die de groep gaat doen.
+
+![](https://raw.githubusercontent.com/ramonghub/Friendzone/master/pics/ActivityActivity.png)
 
 ## Code
 ### Classes
