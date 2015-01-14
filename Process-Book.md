@@ -1,20 +1,20 @@
 ## Week 1
-**Maandag**
-* Idee bedenken
-* Proposal Document maken
-**Dinsdag**
-* Proposal Document maken
-* Programming Environment in orde maken
-### Woensdag
-* Programming Environment in orde maken
-* Design Document maken
-Donderdag
-* Design Document maken
-* Informatie verzamelen parse.com
-### Vrijdag
-* Mogelijkheden met parse.com testen
-* Tutorials bekijken van parse.com
-* Inlogmogelijkheden toevoegen
+* Maandag
+1.  Idee bedenken
+* * Proposal Document maken
+* ### Dinsdag
+* * Proposal Document maken
+* * Programming Environment in orde maken
+* ### Woensdag
+* * Programming Environment in orde maken
+* * Design Document maken
+* Donderdag
+* * Design Document maken
+* * Informatie verzamelen parse.com
+* ### Vrijdag
+* * Mogelijkheden met parse.com testen
+* * Tutorials bekijken van parse.com
+* * Inlogmogelijkheden toevoegen
 ## Week 2
 ### Maandag
 * -
