@@ -8,12 +8,13 @@ Friendzone is een app die de gebruiker in staat stelt om met een bepaalde (groep
 * Per groep kan worden gezien welke activiteiten er zijn gepland
 * De gebruiker kan aanwezig en afwezig zetten.
 * De gebruiker kan zijn/haar voorkeur aangeven per activiteit
-
-### Optional functions
-* De gebruiker kan zich registreren.
 * De gebruiker kan een groep aanmaken.
+* De gebruiker kan een groep joinen.
 * De gebruiker kan een activiteit aanmaken.
 * De gebruiker kan een mogelijkheid toevoegen in het activiteiten scherm.
+
+### Optional functions
+* De gebruiker kan zich registreren
 * De locatie van de activiteit is in te stellen met Google Maps.
 * Er is een kalenderweergave aanwezig waarin de activiteiten geselecteerd kunnen worden.
 * Bij een activiteit die heeft plaats gevonden kunnen foto’s worden toegevoegd.
@@ -38,10 +39,10 @@ De gebruiker kan hier een overzicht zien van de activiteiten per groep. Door mid
 
 ![](https://raw.githubusercontent.com/ramonghub/Friendzone/master/pics/ActivityGroup.png)
 
-* **Activity: Add group (optioneel)**
+* **Activity: Add group**
 De gebruiker is hier in staat om een groep toe te voegen, met benaming en leden. Mogelijk wordt dit gedeelte afgehandeld door parse.com. 
 
-* **Activity: Add activity (optioneel)**
+* **Activity: Add activity**
 De gebruiker kan een activiteit toevoegen. Mogelijk wordt dit gedeelte afgehandeld door parse.com. 
 
 * **Activity: Activity**
