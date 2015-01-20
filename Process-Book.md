@@ -19,8 +19,8 @@ Inlogmogelijkheden toevoegen.
 ## Week 2
 **Maandag**
 **Dinsdag**
-Inlog mogelijkheid finetunen
-Registratie functie toegevoegd
+Inlog mogelijkheid finetunen;
+Registratie functie toegevoegd;
 Bugfixen, applicatie wou niet meer starten.
 **Woensdag**
 Bijna gehele dag bezig geweest met bugfixen. Applicatie wou niet meer starten;
