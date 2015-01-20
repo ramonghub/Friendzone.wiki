@@ -35,7 +35,9 @@ Presentatie geven.
 
 ## Week 3
 **Maandag**
+Opzoek naar manier om query's te maken om er voor te zorgen dat de juiste gegevens worden getoond op elk scherm, tot op heden nog niet gelukt.
 **Dinsdag**
+Query's opzoeken en gedeeltelijk implementeren.
 **Woensdag**
 **Donderdag**
 **Vrijdag**
