@@ -37,10 +37,13 @@ Presentatie geven.
 **Maandag**
 Opzoek naar manier om query's te maken om er voor te zorgen dat de juiste gegevens worden getoond op elk scherm, tot op heden nog niet gelukt.
 **Dinsdag**
-Query's opzoeken en gedeeltelijk implementeren.
+Kennis opdoen over weergeven van Parse data.
 **Woensdag**
+Query's opzoeken en gedeeltelijk implementeren.
 **Donderdag**
+ActionBar Menu implementeren; Query maken om activiteiten van huidige gebruiker te kunnen tonen; Lezing
 **Vrijdag**
+Presentatie voorbereiden; Presenteren; ..
 
 ## Week 4
 **Maandag**
