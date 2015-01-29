@@ -13,6 +13,8 @@ Hieronder worden alle activities besproken..
 ##### LoginActivity
 Deze activity laat de user inloggen. Dit kan doormiddel van het invoeren van zijn/haar username en bijbehorende wachtwoord. Ook kan de user op de button ‘registreren klikken en wordt verwezen naar SignUpActivity.
 
+![](https://github.com/ramonghub/Friendzone/blob/master/doc/2015-01-29%2020.46.24.png)
+
 ##### SignUpActivity
 
 De gebruiker kan zich registreren door middel van een registratiescherm. Gebruikersnaam, wachtwoord en controle wachtwoord dienen hier te worden ingevoerd.
