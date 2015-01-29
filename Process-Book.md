@@ -21,12 +21,18 @@ De gebruiker kan zich registreren door middel van een registratiescherm. Gebruik
 
 In dit scherm worden groepen van waarvan de user lid is weergegeven in een listview. Verder gebeurt er in dit scherm niks. Wel is er in de ActionBar de mogelijkheid om naar NewAddGroupActivity te gaan.
 
+![](https://github.com/ramonghub/Friendzone/blob/master/doc/2015-01-29%2020.39.25.png)
+
 ##### MainActivity
 Deze pagina wordt geopend wanneer de gebruiker is ingelogd. Op deze pagina wordt een weergave getoond van de activiteiten waaraan de gebruiker deelneemt. De activiteiten worden als lijst weergegeven.
+
+![](https://github.com/ramonghub/Friendzone/blob/master/doc/2015-01-29%2020.39.36.png)
 
 ##### SelectedActivity
 
 Wanneer een activiteit wordt aangeklikt worden de details getoond. In dit scherm kan er worden aangegeven welke activiteit de gebruiker wel of niet wil doen. De activiteit met de meeste stemmen komt bovenaan te staan. Dit is dan de activiteit die de groep gaat doen.
+
+![](https://github.com/ramonghub/Friendzone/blob/master/doc/2015-01-29%2020.39.55.png)
 
 ##### AddGroupActivity
 
@@ -36,8 +42,12 @@ In dit scherm kan de gebruiker een groep joinen, oftewel lid worden van een reed
 
 In dit scherm kan de gebruiker een nieuwe groep aanmaken. Tegelijkertijd kan hij/zij dan gebruikers toevoegen door deze te selecteren. 
 
+![](https://github.com/ramonghub/Friendzone/blob/master/doc/2015-01-29%2020.40.15.png)
+
 ##### AddActivity
 De gebruiker kan hier een activiteit toevoegen. Hij/zij dient een naam in te voeren en een groep te selecteren.
+
+![](https://github.com/ramonghub/Friendzone/blob/master/doc/2015-01-29%2020.39.48.png)
 
 ### MVP & NTH
 ##### Minimum Viable Product
