@@ -1,10 +1,47 @@
-# Design Document
-Friendzone is een app die de gebruiker in staat stelt om met een bepaalde (groep) andere gebruiker(s) een activiteit te plannen. De gebruiker kan voor een activiteit zijn/haar voorkeur van activiteit aangeven. Uiteindelijk wordt activiteit met de meeste stemmen bekend.
+_Name: Ramon Geessink_
+_Student-number: 10794913_
+_Date: 29-1-2015_
 
-## Functionaliteiten
-### Minimum viable product
+## Process Book: Friendzone
+
+### Kort samengevat:
+Friendzone is een app die de gebruiker in staat stelt om met een bepaalde (groep) lid te worden. Samen met de andere leden van de groep kan er een bepaalde activiteit worden gekozen. Iemand maakt een bepaalde activiteit aan en binnen deze activiteit zijn een aantal opties te kiezen. Op deze opties kan men stemmen. Er kan bijvoorbeeld worden gestemd naar welke film de groep gaat.
+
+### Look
+Hieronder worden alle activities besproken..
+
+##### LoginActivity
+Deze activity laat de user inloggen. Dit kan doormiddel van het invoeren van zijn/haar username en bijbehorende wachtwoord. Ook kan de user op de button ‘registreren klikken en wordt verwezen naar SignUpActivity.
+
+##### SignUpActivity
+
+De gebruiker kan zich registreren door middel van een registratiescherm. Gebruikersnaam, wachtwoord en controle wachtwoord dienen hier te worden ingevoerd.
+
+##### GroupActivity
+
+In dit scherm worden groepen van waarvan de user lid is weergegeven in een listview. Verder gebeurt er in dit scherm niks. Wel is er in de ActionBar de mogelijkheid om naar NewAddGroupActivity te gaan.
+
+##### MainActivity
+Deze pagina wordt geopend wanneer de gebruiker is ingelogd. Op deze pagina wordt een weergave getoond van de activiteiten waaraan de gebruiker deelneemt. De activiteiten worden als lijst weergegeven.
+
+##### SelectedActivity
+
+Wanneer een activiteit wordt aangeklikt worden de details getoond. In dit scherm kan er worden aangegeven welke activiteit de gebruiker wel of niet wil doen. De activiteit met de meeste stemmen komt bovenaan te staan. Dit is dan de activiteit die de groep gaat doen.
+
+##### AddGroupActivity
+
+In dit scherm kan de gebruiker een groep joinen, oftewel lid worden van een reeds aangemaakte groep. Ook kan de gebruiker middels de ActionBar naar NewAddGroupActivity worden verwezen.
+
+##### NewAddGroupActivity
+
+In dit scherm kan de gebruiker een nieuwe groep aanmaken. Tegelijkertijd kan hij/zij dan gebruikers toevoegen door deze te selecteren. 
+
+##### AddActivity
+De gebruiker kan hier een activiteit toevoegen. Hij/zij dient een naam in te voeren en een groep te selecteren.
+
+### MVP & NTH
+##### Minimum Viable Product
 * Gebruiker kan inloggen met eigen account
-* Er kan een overzicht van activiteiten waar gebruiker aan deel neemt worden weergegeven
 * Per groep kan worden gezien welke activiteiten er zijn gepland
 * De gebruiker kan aanwezig en afwezig zetten.
 * De gebruiker kan zijn/haar voorkeur aangeven per activiteit
@@ -13,72 +50,34 @@ Friendzone is een app die de gebruiker in staat stelt om met een bepaalde (groep
 * De gebruiker kan een activiteit aanmaken.
 * De gebruiker kan een mogelijkheid toevoegen in het activiteiten scherm.
 
-### Optional functions
+##### Nice To Have Features
 * De gebruiker kan zich registreren
 * De locatie van de activiteit is in te stellen met Google Maps.
 * Er is een kalenderweergave aanwezig waarin de activiteiten geselecteerd kunnen worden.
 * Bij een activiteit die heeft plaats gevonden kunnen foto’s worden toegevoegd.
 
-## Visualisatie
-### Activities / Methods
-* **Activity: Login scherm**
-In dit scherm kan de gebruiker inloggen. Gebruikersnaam en wachtwoord dienen hierbij te worden opgegeven.
+### Keuzes, keuzes, keuzes
+Het koste mij veel tijd om tot het Minimum Viable Product te komen. Tot op de laatste dag (donderdag) ben ik nog bezig geweest met het implementeren van de functionaliteiten. Gelukkig heb ik mijn MVP wel af kunnen krijgen. Ik heb in het proces weinig bijzondere keuzes moeten maken, mede doordat ik niet de tijd overhad om ‘Nice to Have’ features in te bouwen. Echter heb ik wel een verandering doorgevoerd, namelijk het wijzigen van het scherm GroupActivity. Het was in eerste instantie de bedoeling dat de groep hier geselecteerd kon worden d.m.v. een dropdown menu. Echter is dit uiteindelijk een listview geworden. De activiteiten kunnen nu per groep worden weergegeven.
 
-![](https://raw.githubusercontent.com/ramonghub/Friendzone/master/pics/ActivityLogin.png)
-
-* **Activity: Registreren (optioneel)**
-De gebruiker kan zich registreren door middel van een registratiescherm. Gebruikersnaam, wachtwoord en controle wachtwoord dienen hier te worden ingevoerd. Wegens tijdnood kan het zijn dat deze functionaliteit achter wegen wordt gelaten.
-
-* **Activity: Me**
-Deze pagina wordt geopend wanneer de gebruiker is ingelogd. Op deze pagina wordt een weergave getoond van de activiteiten waaraan de gebruiker deelneemt. De activiteiten worden als lijst weergegeven, echter zou het mooier zijn dat het als kalender wordt weergegeven. Op dit moment is het echter nog niet duidelijk of dit haalbaar is.
-
-![](https://raw.githubusercontent.com/ramonghub/Friendzone/master/pics/ActivityMe.png)
-
-* **Activity: Group**
-De gebruiker kan hier een overzicht zien van de activiteiten per groep. Door middel van een (dropdown)menu kan de groep geselecteerd worden. De activiteiten van de groep worden dan weergegeven, met bijbehorende informatie. Het betreft hier de informatie: hoogst scorende activiteit, datum. Er kan hier worden aangegeven of je aanwezig bent of niet.
-
-![](https://raw.githubusercontent.com/ramonghub/Friendzone/master/pics/ActivityGroup.png)
-
-* **Activity: Add group**
-De gebruiker is hier in staat om een groep toe te voegen, met benaming en leden. Mogelijk wordt dit gedeelte afgehandeld door parse.com. 
-
-* **Activity: Add activity**
-De gebruiker kan een activiteit toevoegen. Mogelijk wordt dit gedeelte afgehandeld door parse.com. 
-
-* **Activity: Activity**
-Wanneer een activiteit wordt aangeklikt worden de details getoond. In dit scherm kan er worden aangegeven welke activiteit de gebruiker wel of niet wil doen. De activiteit met de meeste stemmen komt bovenaan te staan. Dit is dan de activiteit die de groep gaat doen.
-
-![](https://raw.githubusercontent.com/ramonghub/Friendzone/master/pics/ActivityActivity.png)
-
-## Code
-### Classes
-Om de applicatie volledig werkend te krijgen zijn er meerdere classes benodigd. De volgende classes worden hoogstwaarschijnlijk geïmplementeerd. Per class staat beschreven wat de class afhandelt en waarvoor de class in het leven is geroepen. 
-
-* **ParseData:**  De data van de database wordt hier opgehaald.
-* **SingleList:**  De opmaak van de listview wordt hier bepaald.
-* **..**
-
-### Data sets & API’s
-Voor deze app zij geen externe data sets benodigd. Om het gebruik van een online database mogelijk te maken wordt gebruik gemaakt van parse.com. Deze API wordt gebruikt voor het afhandelen van de gebruikersaccounts en de gegevens van de activiteiten. Een mogelijke andere implementatie van een API is de API van Google Maps. Google Maps kan worden gebruikt om de locatie van de activiteit aan te geven.
+### Waar lagen de uitdagingen?
+De grootste uitdaging dat het voornamelijk in het gebruik maken van Parse. In eerste instantie leek dit heel er makkelijk. Dat was het in het begin ook. Data ophalen was vrij makkelijk en ook het inlogscherm maken was niet heel erg moeilijk. Echter wanneer je data wou ophalen die te maken had met relaties dan was het een stuk moeilijker. Ik ben heel veel tijd kwijt geraakt met het uitzoeken hoe ik bepaalde informatie kon ophalen en hoe ik de database het beste in kon delen. In eerste instantie heb ik dit met Parse Relations gedaan, maar het bleek uiteindelijk makkelijker te zijn om met Arrays te werken. De documentatie van Parse bood in de meeste gevallen geen uitkomst en was vrij beperkt. Makkelijke dingen werden heel uitgebreid beschreven en moeilijke dingen heel beknopt.
 
 ### Database
-In de parse database zijn er verschillende gegevens aanwezig. De structuur van de database is nog niet helemaal duidelijk. De volgende gegevens zijn in ieder geval aanwezig in de database:
-- Aanwezig (String: Ja/Nee)
-- Tijd (Time)
-- Datum (Date)
-- Option (String)
-- Groep (String)
-- Groepsleden (String)
-- Stemmen (Int)
-- Favorite (Int)
-- Best (String)
-
-## Overige
-### Planning
-De applicatie zal gebouwd worden in chronologische volgorde. Dat wil zegge dat ik zal beginnen met het inlogscherm. Vervolgens word de activity die de persoonlijke activiteiten weergeeft gemaakt. Daarna de activity die de groepen weergeeft. En als laatste de geselecteerde activiteit-pagina met de geselecteerde activiteit en de bijbehorende mogelijkheden. Aan de hand van de kennis die ik heb opgedaan tijdens het traject word er, wanneer er nog tijd over is, bekeken welke functionaliteiten er nog geïmplementeerd kunnen worden. 
-
-### Verwachte problemen
-Omdat ik geen kennis heb over het toepassen van de plugins van parse.com zou ik hier obstakels kunnen tegen komen. Eventuele problemen zou ik kunnen oplossen door kennis in te winnen bij de website of hulp kunnen vragen aan een van de begeleiders. 
-
-### Vergelijkbare apps
-Er zijn verschillende vergelijkbare apps beschikbaar in de Play Store. De applicatie van datumprikker is echter de meest gedownloade. datumprikker.nl is een populaire website die veel wordt gebruikt om met anderen een geschikte datum te vinden. De applicatie van datumprikker.nl doet nagenoeg het zelfde als de website. De datumprikker.nl app is uitgebreider dan de applicatie die gemaakt gaat worden. Veel van de functionaliteiten van datumprikker.nl worden weg gelaten.
+In de parse database zijn er verschillende gegevens aanwezig. De structuur van de database is alsvolgt.
+- **User**
+- ID
+- Username
+- Password
+- **Group**
+- ID
+- group_name
+- members [array]
+- **Activity**
+- ID
+- activity_name
+- date
+- group [array]
+- **Option**
+- ID
+- option_name
+- attending [array]
