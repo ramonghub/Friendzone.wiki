@@ -1,10 +1,10 @@
-## Overzicht:
+## Overzicht
 
-[Comments by Ferron](https://github.com/jelleswester/Breinbreker/wiki/Comments-by-Ferron)
+[Code Review #1](https://github.com/jelleswester/Breinbreker/wiki/Comments-by-Ferron)
 
-[Comments by Ramon](https://github.com/jelleswester/Breinbreker/wiki/Comments-by-Ramon)
+[Code Review #2](https://github.com/jelleswester/Breinbreker/wiki/Comments-by-Ramon)
 
-[Comments by Riaan](https://github.com/jelleswester/Breinbreker/wiki/Comments-by-Riaan)
+[Code Review #3](https://github.com/jelleswester/Breinbreker/wiki/Comments-by-Riaan)
 
 [Daily Notes](https://github.com/jelleswester/Breinbreker/wiki/Daily-Notes)
 
